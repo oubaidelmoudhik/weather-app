@@ -1,0 +1,14 @@
+@import url(../../index.css);
+.primary-button {
+  border-radius: var(--radius-12);
+  padding: var(--spacing-200) var(--spacing-300);
+  background-color: var(--blue-500);
+  border: none;
+  color: var(--neutral-0);
+}
+.primary-button:hover {
+  background-color: var(--blue-700);
+}
+.primary-button:focus {
+  box-shadow: 0 0 0 3px var(--neutral-900), 0 0 0 5px var(--blue-500);
+}

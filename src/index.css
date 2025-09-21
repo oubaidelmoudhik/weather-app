@@ -1,0 +1,169 @@
+:root {
+  /* Neutral */
+  --neutral-900: #02012c;
+  --neutral-800: #262540;
+  --neutral-700: #302f4a;
+  --neutral-600: #3c3b5e;
+  --neutral-300: #acacb7;
+  --neutral-200: #d4d3d9;
+  --neutral-0: #ffffff;
+
+  /* Orange */
+  --orange-500: #ff820a;
+
+  /* Blue */
+  --blue-500: #465bd9;
+  --blue-700: #2b1b9c;
+
+  /* Font Families */
+  --font-dm-sans: "DM Sans", sans-serif;
+  --font-bri-grotesque: "Bricolage Grotesque", sans-serif;
+
+  /* Text Presets */
+  --text-preset-1-size: 96px;
+  --text-preset-1-line: 100%;
+  --text-preset-1-spacing: -2px;
+  --text-preset-1-weight: 600; /* SemiBold */
+  --text-preset-1-style: italic;
+  --text-preset-1-family: var(--font-dm-sans);
+
+  --text-preset-2-size: 52px;
+  --text-preset-2-line: 120%;
+  --text-preset-2-spacing: 0;
+  --text-preset-2-weight: 700; /* Bold */
+  --text-preset-2-family: var(--font-bri-grotesque);
+
+  --text-preset-3-size: 32px;
+  --text-preset-3-line: 100%;
+  --text-preset-3-spacing: 0;
+  --text-preset-3-weight: 300; /* Light */
+  --text-preset-3-family: var(--font-dm-sans);
+
+  --text-preset-4-size: 28px;
+  --text-preset-4-line: 120%;
+  --text-preset-4-spacing: 0;
+  --text-preset-4-weight: 700; /* Bold */
+  --text-preset-4-family: var(--font-dm-sans);
+
+  --text-preset-5-size: 20px;
+  --text-preset-5-line: 120%;
+  --text-preset-5-spacing: 0;
+  --text-preset-5-weight: 600; /* SemiBold */
+  --text-preset-5-family: var(--font-dm-sans);
+
+  --text-preset-6-size: 20px;
+  --text-preset-6-line: 120%;
+  --text-preset-6-spacing: 0;
+  --text-preset-6-weight: 500; /* Medium */
+  --text-preset-6-family: var(--font-dm-sans);
+
+  --text-preset-7-size: 18px;
+  --text-preset-7-line: 120%;
+  --text-preset-7-spacing: 0;
+  --text-preset-7-weight: 500; /* Medium */
+  --text-preset-7-family: var(--font-dm-sans);
+
+  --text-preset-8-size: 14px;
+  --text-preset-8-line: 120%;
+  --text-preset-8-spacing: 0;
+  --text-preset-8-weight: 500; /* Medium */
+  --text-preset-8-family: var(--font-dm-sans);
+
+  --spacing-0: 0px;
+  --spacing-025: 2px;
+  --spacing-050: 4px;
+  --spacing-075: 6px;
+  --spacing-100: 8px;
+  --spacing-125: 10px;
+  --spacing-150: 12px;
+  --spacing-200: 16px;
+  --spacing-250: 20px;
+  --spacing-300: 24px;
+  --spacing-400: 32px;
+  --spacing-500: 40px;
+  --spacing-600: 48px;
+  --spacing-800: 64px;
+  --spacing-1000: 80px;
+  --spacing-1200: 96px;
+  --spacing-1400: 112px;
+  --spacing-1600: 128px;
+  --spacing-1800: 140px;
+
+  --radius-0: 0px;
+  --radius-4: 4px;
+  --radius-6: 6px;
+  --radius-8: 8px;
+  --radius-10: 10px;
+  --radius-12: 12px;
+  --radius-16: 16px;
+  --radius-20: 20px;
+  --radius-24: 24px;
+  --radius-full: 999px;
+}
+
+/* Typography Utility Classes */
+
+.text-preset-1 {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 600; /* SemiBold */
+  font-style: italic;
+  font-size: 96px;
+  line-height: 100%;
+  letter-spacing: -2px;
+}
+
+.text-preset-2 {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 700; /* Bold */
+  font-size: 52px;
+  line-height: 120%;
+  letter-spacing: 0;
+}
+
+.text-preset-3 {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 300; /* Light */
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 0;
+}
+
+.text-preset-4 {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 700; /* Bold */
+  font-size: 28px;
+  line-height: 120%;
+  letter-spacing: 0;
+}
+
+.text-preset-5 {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 600; /* SemiBold */
+  font-size: 20px;
+  line-height: 120%;
+  letter-spacing: 0;
+}
+
+.text-preset-6 {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500; /* Medium */
+  font-size: 20px;
+  line-height: 120%;
+  letter-spacing: 0;
+}
+
+.text-preset-7 {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500; /* Medium */
+  font-size: 18px;
+  line-height: 120%;
+  letter-spacing: 0;
+}
+
+.text-preset-8 {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500; /* Medium */
+  font-size: 14px;
+  line-height: 120%;
+  letter-spacing: 0;
+}
