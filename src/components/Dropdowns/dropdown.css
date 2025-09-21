@@ -1,3 +1,5 @@
+@import url("../../index.css");
+
 .dropdown {
   position: relative;
   display: inline-block;
@@ -7,14 +9,11 @@
 
 .dropdown button {
   width: 100%;
-  padding: 10px;
-  font-size: 16px;
-  cursor: pointer;
-  border: 1px solid #ccc;
-  border-radius: 6px; /* fully rounded when closed */
-  background: white;
+  padding: var(--spacing-100) 18px;
+  border: none;
+  background: var(--neutral-800);
+  color: var(--neutral-0);
   text-align: left;
-  transition: border-radius 0.2s ease;
 }
 
 .dropdown-content {
@@ -22,14 +21,16 @@
   max-height: 0;
   transition: max-height 0.3s ease;
   position: absolute;
-  top: 100%;
+  top: calc(100% - 1px);
   left: 0;
-  width: 100%;
+  width: calc(100% - 16px);
   border-top: none; /* avoid double border */
   border-radius: 0 0 6px 6px; /* only bottom rounded */
-  background: white;
+  background: var(--neutral-800);
+  color: var(--neutral-0);
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
   z-index: 1000;
+  padding: 0 var(--spacing-100) 0 var(--spacing-100);
 }
 
 .dropdown-content div {
@@ -38,15 +39,22 @@
 }
 
 .dropdown-content div:hover {
-  background: #f0f0f0;
+  background: var(--neutral-700);
+}
+
+.dropdown-item {
+  padding: var(--spacing-100) var(--spacing-125);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.dropdown-item:hover {
+  background: var(--neutral-700);
 }
 
 /* Open state */
 .dropdown.open button {
   border-bottom-left-radius: 0;
   border-bottom-right-radius: 0;
-}
-
-.dropdown.open .dropdown-content {
-  max-height: 300px; /* enough for all days */
 }

@@ -1,20 +1,14 @@
-import { useState, useEffect, useRef } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import "./dropdown.css";
 
-const days = [
-  "Sunday",
-  "Monday",
-  "Tuesday",
-  "Wednesday",
-  "Thursday",
-  "Friday",
-  "Saturday",
-];
-
-export default function Dropdown() {
-  const [selectedDay, setSelectedDay] = useState("Monday");
+const Dropdown = ({ items = [], defaultSelected = null }) => {
+  const [selectedItem, setSelectedItem] = useState(
+    defaultSelected || (items.length > 0 ? items[0] : "")
+  );
   const [isOpen, setIsOpen] = useState(false);
   const dropdownRef = useRef(null);
+  const contentRef = useRef(null);
+  const [maxHeight, setMaxHeight] = useState(0);
 
   // Close dropdown if clicking outside
   useEffect(() => {
@@ -27,24 +21,43 @@ export default function Dropdown() {
     return () => window.removeEventListener("click", handleClickOutside);
   }, []);
 
+  // Update maxHeight dynamically
+  useEffect(() => {
+    if (contentRef.current) {
+      setMaxHeight(contentRef.current.scrollHeight);
+    }
+  }, [items, isOpen, selectedItem]);
+
   return (
     <div className={`dropdown ${isOpen ? "open" : ""}`} ref={dropdownRef}>
-      <button onClick={() => setIsOpen(!isOpen)}>{selectedDay}</button>
-      <div className="dropdown-content">
-        {days
-          .filter((day) => day !== selectedDay)
-          .map((day) => (
+      <button
+        className="text-preset-7 dropdown-item"
+        onClick={() => setIsOpen(!isOpen)}
+      >
+        {selectedItem}
+      </button>
+      <div
+        className="dropdown-content"
+        ref={contentRef}
+        style={{ maxHeight: isOpen ? `${maxHeight}px` : "0px" }}
+      >
+        {items
+          .filter((item) => item !== selectedItem)
+          .map((item) => (
             <div
-              key={day}
+              className="dropdown-item text-preset-7"
+              key={item}
               onClick={() => {
-                setSelectedDay(day);
+                setSelectedItem(item);
                 setIsOpen(false);
               }}
             >
-              {day}
+              {item}
             </div>
           ))}
       </div>
     </div>
   );
-}
+};
+
+export default Dropdown;
